@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,100
+Que faire avec deux citrons ?
+
+2
+00:00:03,350 --> 00:00:06,900
+On les presse et on ajoute de l'eau froide.
+
+3
+00:00:07,000 --> 00:00:09,650
+On essaie maintenant ?
