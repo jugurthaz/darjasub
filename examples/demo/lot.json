@@ -1,0 +1,4 @@
+{
+  "required_tracks": ["arq", "fr", "en"],
+  "expected_ids": ["intro", "astuce", "fin"]
+}
